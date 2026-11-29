@@ -1,10 +1,1 @@
-@@||web-cdn.bsky.app^
-@@||public.api.bsky.app^
-@@||events.bsky.app^
-@@||api.bsky.app^
-@@||live-events.workers.bsky.app^
-@@||app-config.workers.bsky.app^
-@@||cdn.bsky.app^
-@@||video.bsky.app^
-@@||video.cdn.bsky.app^
-@@||bsky.social^
+
